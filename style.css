@@ -1,0 +1,295 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #000;
+    color: #fff;
+}
+.zero{
+    background: #000;
+    padding: 20PX 300PX;
+    display: flex
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.header{
+    position: relative;
+    height: 50vh;
+    background-image: url('touche.jpg');
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+.hero-header .overlay{
+    position: absolute;
+    top: 0; left: 0;right: 0; bottom: 0;
+    background: rgba(0, 6,8, 4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0  20px ;
+}
+.header-content{
+position: relative;
+z-index: 2;
+max-width: 800px;
+}
+.header-content h1
+{
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #F7B500;
+}
+.header-content p{
+    font-size: 18px;
+    margin-bottom: 30px;
+    color:white;
+}
+.btn-header
+{
+    background-color: #F7B500;
+    color: #000;
+    padding: 12px 24px ;
+    border-radius: 5px;
+    text-decoration: none;
+    transition:background 0.3s ease ;
+}
+.btn-header.hover{
+    background-color: #e0a800;
+}
+
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span{
+    font-size: 24px;
+    font-weight: bold;
+    color: #f7b500;
+}
+
+.logo img{
+    height: 40px;
+    width: auto;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20PX;
+}
+nav a:hover{
+    color: #F7B500;
+}
+
+.section{
+    padding: 60PX 30px;
+    border-bottom: 1px solid #333;
+}
+
+h1,h2{
+    color: #f7b500;
+}
+
+ul,ol{
+    padding-left: 20px;
+    color: #ddd;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #f7b500;
+    color: 000;
+    text-decoration:none;
+    border-radius: 5px ;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #fff;
+    color: #000;
+}
+.produit-liste{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 30px;
+}
+.produit-item {
+    display: flex;
+    flex-wrap: wrap;
+    background: rgba(255, 255, 0,0.05);
+    border-radius: 12px;
+    overflow: hidden;
+    backdrop-filter:blur(2px);
+}
+.image-container img{
+    width: 70%;
+    transition: transform 0.4s ease;
+    display: block;
+}
+.image-container{
+    flex: 1 1 300px;
+    overflow: hidden;
+    max-width: 400px;
+
+}
+.image-container:hover img{
+    transform: scale(1.1);
+}
+.produit-desc{
+    flex: 2;
+    padding: 20px;
+    color: #fff;
+
+}
+.produit-desc h3{
+    margin-top: 0;
+    color:#F7B500;
+}
+.produit-desc p {
+  margin: 10px 0 0 ;
+  color:#ddd;
+}
+
+
+.temoin img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.temoin p{
+    margin: 0;
+    color: #ddd;
+}
+
+.formulaire-commentaire{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.formulaire-commentaire input
+.formulaire-commentaire textarea{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+
+}
+.formulaire-commentaire button{
+    background: #f7b500;
+    color: #000;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.com-form{
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255, 255,255,0.04);
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+}
+.com-form h3{
+    color: #F7B500;
+    margin-bottom: 15px;
+}
+.com-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.com-form input,
+.com-form textarea,
+.com-form select {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.com-form button {
+    padding: 10px;
+    background: #F7B500;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+.com-form button:hover{
+    background: #e0a800;
+}
+
+.footer{
+    background-color: #111;
+    color: #ccc;
+    padding:60px 20px 30px ;
+    font-size: 14px;
+
+}
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+}
+.footer h2,.footer h3{
+    color: #f7b500;
+    margin-bottom: 15px;
+}
+.footer p , .footer li {
+    margin: 5px 0;
+}
+
+.footer ul{
+    list-style: none;
+    padding: 0;
+}
+.footer a{
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+}
+.footer a:hover{
+    color: #fff;
+}
+.social-icons a img{
+    width: 24px;
+    margin-right: 10px;
+    filter: brightness(80%);
+    transition: 0.3s ease;
+}
+.social-icons a:hover img{
+    transform: scale(1.1);
+    filter: brightness(100%);
+}
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #888;
+}
